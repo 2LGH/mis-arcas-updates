@@ -1,7 +1,7 @@
 {
-  "version": "0.23.3",
-  "url": "https://github.com/MisArcas/mis-arcas-updates/releases/download/v0.23.3/web-0.23.3.zip",
-  "sha256": "15cdaa9bc598134a26cd3e713f9f88fdedda99f22f972bf70a79fd5bbf3331d6",
-  "notes": "En Editar Casa se pueden vaciar los movimientos: quedan la Casa, las arcas, las tarjetas y el saldo inicial. Se borran gastos, ingresos, transferencias, cuotas, cobros, fijos, ajustes y resúmenes importados. Las deudas con otras Casas no se tocan.",
+  "version": "0.23.4",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.23.4/web-0.23.4.zip",
+  "sha256": "0809c6487b7ebc07295a4df8ce0d3bf4487653bcd31f5a847bbdf22a3cc66e12",
+  "notes": "Pago de dólares por un arca aparte, observaciones en cada gasto con tarjeta, y el signo menos en los pagos ya hechos del resumen.",
   "minNativeVersion": "0.1.1"
 }
