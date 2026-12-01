@@ -1,0 +1,7 @@
+{
+  "version": "0.23.5",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.23.5/web-0.23.5.zip",
+  "sha256": "a850067212476ff6544bdc16b3075d7defb18d66da49e75dc5600c853ae6bc0a",
+  "notes": "Las flechas de Ingreso y Egreso quedan invertidas: el ingreso apunta hacia abajo y el egreso hacia arriba.",
+  "minNativeVersion": "0.1.1"
+}
