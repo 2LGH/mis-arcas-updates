@@ -1,0 +1,7 @@
+{
+  "version": "0.24.1",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.1/web-0.24.1.zip",
+  "sha256": "b39e0df1294ec8d6b4c7635b338afee207819fff53528d75c22cbc7b5959ce40",
+  "notes": "Cuentas con otras Casas mes a mes: saldo neto en el menú y detalle por Casa con lo de este mes y lo vencido.",
+  "minNativeVersion": "0.1.1"
+}

@@ -1,7 +1,7 @@
 {
-  "version": "0.24.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.0/web-0.24.0.zip",
-  "sha256": "9217c6a3839fd5b53b7131685e2e77b2900880c0d44107a05415784db97c3339",
-  "notes": "Repartir una cuota de tarjeta entre Casas. Las flechas invertidas de Ingreso y Egreso siguen incluidas.",
+  "version": "0.24.1",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.1/web-0.24.1.zip",
+  "sha256": "b39e0df1294ec8d6b4c7635b338afee207819fff53528d75c22cbc7b5959ce40",
+  "notes": "Cuentas con otras Casas mes a mes: saldo neto en el menú y detalle por Casa con lo de este mes y lo vencido.",
   "minNativeVersion": "0.1.1"
 }
