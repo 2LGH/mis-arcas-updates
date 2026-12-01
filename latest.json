@@ -1,7 +1,7 @@
 {
-  "version": "0.23.5",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.23.5/web-0.23.5.zip",
-  "sha256": "a850067212476ff6544bdc16b3075d7defb18d66da49e75dc5600c853ae6bc0a",
-  "notes": "Las flechas de Ingreso y Egreso quedan invertidas: el ingreso apunta hacia abajo y el egreso hacia arriba.",
+  "version": "0.24.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.0/web-0.24.0.zip",
+  "sha256": "9217c6a3839fd5b53b7131685e2e77b2900880c0d44107a05415784db97c3339",
+  "notes": "Repartir una cuota de tarjeta entre Casas. Las flechas invertidas de Ingreso y Egreso siguen incluidas.",
   "minNativeVersion": "0.1.1"
 }

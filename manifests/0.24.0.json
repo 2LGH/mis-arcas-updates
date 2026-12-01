@@ -1,0 +1,7 @@
+{
+  "version": "0.24.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.0/web-0.24.0.zip",
+  "sha256": "9217c6a3839fd5b53b7131685e2e77b2900880c0d44107a05415784db97c3339",
+  "notes": "Repartir una cuota de tarjeta entre Casas. Las flechas invertidas de Ingreso y Egreso siguen incluidas.",
+  "minNativeVersion": "0.1.1"
+}
