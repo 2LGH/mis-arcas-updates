@@ -1,7 +1,7 @@
 {
-  "version": "0.24.4",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.4/web-0.24.4.zip",
-  "sha256": "e1761c47aae4e3b704b5e41c050401129014dc2278da375d58abad9dd0ea5da7",
-  "notes": "Pagar a varios: repetir cada mes y editar desde Cuentas con Casas",
+  "version": "0.24.5",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.5/web-0.24.5.zip",
+  "sha256": "42ce6fc1b644a2bda4b5b193d8c24ba90dfcf08cc33ed816267ea4b4970cebaa",
+  "notes": "La anotación de un gasto o cuota de tarjeta se ve como nombre",
   "minNativeVersion": "0.1.1"
 }
