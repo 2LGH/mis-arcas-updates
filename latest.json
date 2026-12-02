@@ -1,7 +1,7 @@
 {
-  "version": "0.24.6",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.6/web-0.24.6.zip",
-  "sha256": "b260abd5b98836fab13fb6497bc6e833e03d11c958bcacc1c3911575dfcb863e",
-  "notes": "Las filas de movimientos vuelven a verse compactas",
+  "version": "0.24.7",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.7/web-0.24.7.zip",
+  "sha256": "bca1e4c8d15d8d22b16e63055b69b855041d7d679a0090daf6ad9e079272fcd6",
+  "notes": "A cobrar y a pagar se pueden desplegar ítem por ítem",
   "minNativeVersion": "0.1.1"
 }
