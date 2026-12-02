@@ -1,0 +1,7 @@
+{
+  "version": "0.24.2",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.2/web-0.24.2.zip",
+  "sha256": "096c55e7ae28e502cfaadf9b34ce06d200261b8bec3e6be086c83c015e2f4f8f",
+  "notes": "Cuentas con Casas: neto del mes en el menú, totales y desglose adentro",
+  "minNativeVersion": "0.1.1"
+}
