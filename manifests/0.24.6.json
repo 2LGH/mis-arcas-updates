@@ -1,0 +1,7 @@
+{
+  "version": "0.24.6",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.6/web-0.24.6.zip",
+  "sha256": "b260abd5b98836fab13fb6497bc6e833e03d11c958bcacc1c3911575dfcb863e",
+  "notes": "Las filas de movimientos vuelven a verse compactas",
+  "minNativeVersion": "0.1.1"
+}
