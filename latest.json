@@ -1,7 +1,7 @@
 {
-  "version": "0.24.3",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.3/web-0.24.3.zip",
-  "sha256": "d910636a5f561c3fe74c84c466bf5d5743dafefd087834515da1a92a602e9eb2",
-  "notes": "Pagar a varios: un total dividido, deudas que le debés, el gasto cuando pagás",
+  "version": "0.24.4",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.4/web-0.24.4.zip",
+  "sha256": "e1761c47aae4e3b704b5e41c050401129014dc2278da375d58abad9dd0ea5da7",
+  "notes": "Pagar a varios: repetir cada mes y editar desde Cuentas con Casas",
   "minNativeVersion": "0.1.1"
 }
