@@ -1,7 +1,7 @@
 {
-  "version": "0.31.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.31.0/web-0.31.0.zip",
-  "sha256": "31975adc812c54a04646992037272f91b2d99c49ff27f00706f25b5da7d64c74",
-  "notes": "0.31.0: neto por Casa en Para revisar, Saldar mes (cobro y pago por separado), editar y eliminar cobros y pagos con otra Casa",
+  "version": "0.32.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.0/web-0.32.0.zip",
+  "sha256": "93f30c819b30001cbe053a96b02b6e57be4bf96b309e2ae78365d87f7b95f695",
+  "notes": "Resumen de tarjeta: total en pesos y total en dólares por separado; pagás cada moneda desde un arca de esa moneda; se corrige el total que sobraba y el vencimiento del PDF.",
   "minNativeVersion": "0.1.1"
 }
