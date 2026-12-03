@@ -1,0 +1,7 @@
+{
+  "version": "0.24.9",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.9/web-0.24.9.zip",
+  "sha256": "860c37caf1dd3923ca5b523678a722bc52b80e5889e2ad5a0066829b8cf1a767",
+  "notes": "Crear arca sin pasar por Editar Casa",
+  "minNativeVersion": "0.1.1"
+}
