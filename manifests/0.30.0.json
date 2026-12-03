@@ -1,0 +1,7 @@
+{
+  "version": "0.30.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.30.0/web-0.30.0.zip",
+  "sha256": "78173b3242f33815acfcf089595abe3783ba9df370ad8bf6b4b1cff42a536f94",
+  "notes": "Pagar resumen con total, mínimo u otra parte; saldo anterior; pago parcial; resumen en dólares; cuadros de cuotas corregidos",
+  "minNativeVersion": "0.1.1"
+}
