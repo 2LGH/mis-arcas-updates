@@ -1,7 +1,7 @@
 {
-  "version": "0.27.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.27.0/web-0.27.0.zip",
-  "sha256": "2628867b19e3a3cac251e8e9a5a0c3aee1307aa1a5065b04fe00b986c51479c0",
-  "notes": "Hoja Movimiento por atributos; fijo dividido entre Casas (ej. alquiler); Cuotas solo con cuotas o tarjeta",
+  "version": "0.28.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.28.0/web-0.28.0.zip",
+  "sha256": "93cf5830c9cfc07cfb91a432a826e5f728c1d1158c24f3d834d412a5c1f7ea76",
+  "notes": "Dividir por ítems en la hoja; ingreso mensual dividido; cada mes con una Casa; pasar un movimiento a Cada mes; pendientes unificados",
   "minNativeVersion": "0.1.1"
 }
