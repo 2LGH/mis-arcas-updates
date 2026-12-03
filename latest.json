@@ -1,7 +1,7 @@
 {
-  "version": "0.25.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.25.0/web-0.25.0.zip",
-  "sha256": "b68c061c72f4fd81f41bf67e7d8f3c487147bfa3be81fe996553b99fa5a3d4e1",
-  "notes": "0.25.0: correcciones de la auditoría (varios repetidos, créditos y dólares de tarjeta, moneda por arca, Comprometido del mes)",
+  "version": "0.26.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.26.0/web-0.26.0.zip",
+  "sha256": "5f1b93bb992c8ee6d6653dcad586eb8437ec11735e7c2808b0d1c94eaf878a14",
+  "notes": "0.26.0: cambio de moneda (comprar y vender dólares con cotización manual)",
   "minNativeVersion": "0.1.1"
 }
