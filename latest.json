@@ -1,7 +1,7 @@
 {
-  "version": "0.28.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.28.0/web-0.28.0.zip",
-  "sha256": "93cf5830c9cfc07cfb91a432a826e5f728c1d1158c24f3d834d412a5c1f7ea76",
-  "notes": "Dividir por ítems en la hoja; ingreso mensual dividido; cada mes con una Casa; pasar un movimiento a Cada mes; pendientes unificados",
+  "version": "0.29.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.29.0/web-0.29.0.zip",
+  "sha256": "b59b3e8e5c78502d369e7ad7583df3d547f0f610b12fe04af2046ae19dbbc69d",
+  "notes": "Navegación nueva: 4 pestañas (Mes, Movimientos, Casas, Billetera), Ajustes en el menú de arriba, Cuotas dentro de Billetera y «Para revisar» con lo vencido en Mes.",
   "minNativeVersion": "0.1.1"
 }
