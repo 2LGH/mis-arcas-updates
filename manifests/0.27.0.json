@@ -1,0 +1,7 @@
+{
+  "version": "0.27.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.27.0/web-0.27.0.zip",
+  "sha256": "2628867b19e3a3cac251e8e9a5a0c3aee1307aa1a5065b04fe00b986c51479c0",
+  "notes": "Hoja Movimiento por atributos; fijo dividido entre Casas (ej. alquiler); Cuotas solo con cuotas o tarjeta",
+  "minNativeVersion": "0.1.1"
+}
