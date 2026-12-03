@@ -1,0 +1,7 @@
+{
+  "version": "0.24.8",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.8/web-0.24.8.zip",
+  "sha256": "d1d6f4e36ac4facd8796027357d9095b74892ad0e12d7f55ceaa0c32cc740d8d",
+  "notes": "La proyección no mueve la pantalla y se agrega la vista Mes",
+  "minNativeVersion": "0.1.1"
+}
