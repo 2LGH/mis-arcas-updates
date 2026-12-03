@@ -1,7 +1,7 @@
 {
-  "version": "0.30.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.30.0/web-0.30.0.zip",
-  "sha256": "78173b3242f33815acfcf089595abe3783ba9df370ad8bf6b4b1cff42a536f94",
-  "notes": "Pagar resumen con total, mínimo u otra parte; saldo anterior; pago parcial; resumen en dólares; cuadros de cuotas corregidos",
+  "version": "0.30.1",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.30.1/web-0.30.1.zip",
+  "sha256": "8964aeab70db339645efb8f461daf6981f2615a18e4954200148ecc3b01e2bd4",
+  "notes": "Eliminar un resumen cargado desde la ficha de la tarjeta; se puede devolver el pago al arca o dejarlo como egreso",
   "minNativeVersion": "0.1.1"
 }
