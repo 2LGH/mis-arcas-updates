@@ -1,7 +1,7 @@
 {
-  "version": "0.24.9",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.24.9/web-0.24.9.zip",
-  "sha256": "860c37caf1dd3923ca5b523678a722bc52b80e5889e2ad5a0066829b8cf1a767",
-  "notes": "Crear arca sin pasar por Editar Casa",
+  "version": "0.25.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.25.0/web-0.25.0.zip",
+  "sha256": "b68c061c72f4fd81f41bf67e7d8f3c487147bfa3be81fe996553b99fa5a3d4e1",
+  "notes": "0.25.0: correcciones de la auditoría (varios repetidos, créditos y dólares de tarjeta, moneda por arca, Comprometido del mes)",
   "minNativeVersion": "0.1.1"
 }
