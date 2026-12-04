@@ -1,7 +1,7 @@
 {
-  "version": "0.32.3",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.3/web-0.32.3.zip",
-  "sha256": "f38c3b6987a4b204fae899f346c1fb70a2dd1cb0d53042d63ce4c20ebb1bf695",
-  "notes": "Pagar, Cargar y Eliminar resumen arriba en la ficha de la tarjeta, con totales por moneda y la lista de consumos plegada.",
+  "version": "0.32.4",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.4/web-0.32.4.zip",
+  "sha256": "68760f3c47cbe1273d11f9d1df7edcfedfaf0c3126c938784925226e29fa136e",
+  "notes": "Totales en dólares en la proyección y deuda de tarjetas en pesos y dólares en la pestaña Mes.",
   "minNativeVersion": "0.1.1"
 }

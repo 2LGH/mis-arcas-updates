@@ -1,0 +1,7 @@
+{
+  "version": "0.32.4",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.4/web-0.32.4.zip",
+  "sha256": "68760f3c47cbe1273d11f9d1df7edcfedfaf0c3126c938784925226e29fa136e",
+  "notes": "Totales en dólares en la proyección y deuda de tarjetas en pesos y dólares en la pestaña Mes.",
+  "minNativeVersion": "0.1.1"
+}
