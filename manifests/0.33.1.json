@@ -1,0 +1,7 @@
+{
+  "version": "0.33.1",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.33.1/web-0.33.1.zip",
+  "sha256": "48a1a54f3502cad1b3a572ca8333f7145b250e73a88da13caecfbe190f45415e",
+  "notes": "En la web de escritorio, la rueda del mouse ya desplaza el contenido (Mes, Movimientos, Casas y Billetera).",
+  "minNativeVersion": "0.1.1"
+}
