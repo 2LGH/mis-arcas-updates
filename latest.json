@@ -1,7 +1,7 @@
 {
-  "version": "0.32.0",
-  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.0/web-0.32.0.zip",
-  "sha256": "93f30c819b30001cbe053a96b02b6e57be4bf96b309e2ae78365d87f7b95f695",
-  "notes": "Resumen de tarjeta: total en pesos y total en dólares por separado; pagás cada moneda desde un arca de esa moneda; se corrige el total que sobraba y el vencimiento del PDF.",
+  "version": "0.32.1",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.1/web-0.32.1.zip",
+  "sha256": "a36282bc3d1f97ac075769e211cec0b65665ef4b961ef9aa680fa50f43d73b9e",
+  "notes": "El pago en dólares del resumen anterior (Su pago en USD) ya no se suma al total a pagar de este resumen.",
   "minNativeVersion": "0.1.1"
 }
