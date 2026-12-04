@@ -1,0 +1,7 @@
+{
+  "version": "0.32.2",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.32.2/web-0.32.2.zip",
+  "sha256": "0e531f6b55d3f7f052b037b350ed57483aaadb51848b6a39384d3021e5923563",
+  "notes": "Cambio de moneda: primero la cotización; si escribís pesos se calculan los dólares, y si editás los dólares se calculan los pesos.",
+  "minNativeVersion": "0.1.1"
+}
