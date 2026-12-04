@@ -1,0 +1,7 @@
+{
+  "version": "0.33.0",
+  "url": "https://github.com/2LGH/mis-arcas-updates/releases/download/v0.33.0/web-0.33.0.zip",
+  "sha256": "aecaf938e713cf7335472b64bafbaf64a686fa5a13d61b616dd73726171de65b",
+  "notes": "Conciliar con el banco: subí el PDF del resumen de cuenta (se lee en el dispositivo y no se guarda) y comparalo con lo cargado en el arca: qué coincide, qué falta, qué sobra y qué tiene otro monto o fecha.",
+  "minNativeVersion": "0.1.1"
+}
